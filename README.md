@@ -6,11 +6,12 @@
 
 </div>
 
-I'm Dennis van Strien. I lead the architecture of the Cloud Center of Excellence at SSC-ICT and
-co-founded [Cloud Positive](https://www.cloudpositive.com). An IT implementation, whether it is an
-Azure platform, a container workload or a single application, only pays off when the organisation
-around it changes too, so that is what I work on and write about. In the end, the people who work
-with it decide whether it adds value or only causes frustration.
+I’m Dennis van Strien, co-founder of [Cloud Positive](https://www.cloudpositive.com/). For the Dutch
+central government I lead the architecture of a Cloud Center of Excellence. An IT implementation,
+whether it is an Azure platform, a container workload or a single application, only pays off when
+the organisation around it changes too, so that is what I work on and write about. Every design
+decision lands on the people who will work with the system every day. I take those decisions with
+care, because they decide whether working with it adds value or causes frustration.
 
 An Azure platform only pays off when the organisation around it changes too. I have spent the last
 years on both sides of that sentence: seven years at Axians from cloud engineer to solutions
