@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1400&color=3B9EFF&center=true&vCenter=true&width=640&lines=Cloud+architecture+that+people+actually+adopt;Azure+%C2%B7+Infrastructure+as+Code+%C2%B7+change;Mise+en+place%2C+then+deploy" alt="Cloud architecture that people actually adopt" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1400&color=3B9EFF&center=true&vCenter=true&width=640&lines=Cloud+architecture+that+people+adopt;Azure+%C2%B7+Infrastructure+as+Code+%C2%B7+change;Mise+en+place%2C+then+deploy" alt="Cloud architecture that people actually adopt" />
 
 <a href="https://www.dennisvanstrien.com"><img src="https://img.shields.io/badge/dennisvanstrien.com-0d1117?style=for-the-badge&logo=googlechrome&logoColor=white" alt="dennisvanstrien.com" /></a> <a href="https://www.dennisvanstrien.com/blog"><img src="https://img.shields.io/badge/Blog-0d1117?style=for-the-badge&logo=rss&logoColor=white" alt="Blog" /></a> <a href="https://www.linkedin.com/in/dennis-van-strien/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
 
@@ -12,26 +12,29 @@ Azure platform, a container workload or a single application, only pays off when
 around it changes too, so that is what I work on and write about. In the end, the people who work
 with it decide whether it adds value or only causes frustration.
 
-### 🎯 What I work on
+An Azure platform only pays off when the organisation around it changes too. I have spent the last
+years on both sides of that sentence: seven years at Axians from cloud engineer to solutions
+architect, and a master's in change management at the Vrije Universiteit Amsterdam, with research
+on why autonomous business units share knowledge or stay in their silos.
 
-**☁️ Cloud architecture.** I design Azure platforms that a team can run and change without me. Every
-design starts with the business requirement and the people who will work with it. Security checks
-run while the design is still on paper, and each decision is written down with its reason.
+**What I work on**
 
-**🧱 Infrastructure as Code.** Environments in Bicep or Terraform, delivered through pipelines: a
-change is reviewed in a pull request before it reaches Azure, and an environment can be rebuilt from
-its repository. My homelab runs the same way; its virtual machines, firewall rules and containers
-all live in Git.
+- Azure architecture and landing zones, cloud-native design, shift-left security
+- Infrastructure as Code: Terraform, Bicep, pipelines
+- GitOps and automation: Ansible, Semaphore, Renovate
+- Change management: why a technical change stalls, and what helps
 
-**🔄 Change management.** My master's research at the Vrije Universiteit Amsterdam was on
-collaboration between business units that each run on their own: how attitudes, culture, leadership
-and structure decide whether they share knowledge or stay in their silos.
+**How I work**
 
-### 🔪 From kitchen to cloud
+- Preparation is the work. Before I ran cloud platforms I ran a kitchen; mise en place there is
+  Infrastructure as Code here.
+- Evidence before opinion.
+- Know what changed, and keep it simple: every change in git, no moving parts for failures that
+  have not happened.
 
-I started as a chef, the last three years as sous chef. The kitchen taught me mise en place:
-everything prepared, in its place, before service starts. Infrastructure as Code is the same
-discipline with different tools.
+**At home** I run a Proxmox cluster where VMs, firewall rules and container stacks are all code,
+deployed through Semaphore. It is where I try ideas with no client at risk, and where much of
+the blog starts.
 
 ### 🛠️ Stack
 
